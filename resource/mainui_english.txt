@@ -1,0 +1,13 @@
+// half-G: English menu dictionary for the built-in mainui. mainui loads
+// resource/mainui_english.txt from any mounted searchpath; shipping it in
+// the APK assets makes it resolve even for mods that don't provide their
+// own localization files (e.g. Gunman Chronicles via the HL fallback).
+// Entries are intentionally empty: English needs no translation, the file
+// only needs to exist so mainui skips its fallback warning and uses the
+// built-in strings.lst values.
+"lang"
+{
+"Language" "english"
+"Tokens"
+{
+}
